@@ -1,0 +1,25 @@
+{
+  "name": "ff-ml-projections",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node src/index.js",
+    "train:all": "node src/ml/train_all_models.js",
+    "eval:all": "node src/ml/evaluate_models.js",
+    "project:week": "node src/scripts/project_week.js",
+    "backfill:features": "node src/scripts/backfill_historical.js",
+    "cron": "node src/cron/scheduler.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs-node": "^4.22.0",
+    "axios": "^1.7.0",
+    "danfojs-node": "^1.4.0",
+    "dotenv": "^16.4.0",
+    "express": "^4.19.2",
+    "node-cron": "^3.0.3",
+    "pino": "^9.3.1",
+    "pino-pretty": "^11.2.2"
+  }
+}
